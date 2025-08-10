@@ -1,0 +1,47 @@
+{
+  "global": {
+    "fps": 30,
+    "bitrate": "6M",
+    "align": "center",
+    "max_width_px": 1000
+  },
+  "line1": {
+    "font_primary_name": "Thonburi-Bold",
+    "font_size": 64,
+    "font_color": "#FFD700",
+    "stroke_color": "#000000",
+    "stroke_width": 4,
+    "box": true,
+    "box_color": "#FF0000",
+    "box_opacity": 0.8,
+    "box_radius": 16,
+    "box_padding": 20,
+    "y": 0.10
+  },
+  "line2": {
+    "font_primary_name": "Thonburi-Bold",
+    "font_size": 58,
+    "font_color": "#FFFFFF",
+    "stroke_color": "#000000",
+    "stroke_width": 3,
+    "box": true,
+    "box_color": "#000000",
+    "box_opacity": 0.6,
+    "box_radius": 12,
+    "box_padding": 18,
+    "y": 0.18
+  },
+  "line3": {
+    "font_primary_name": "Thonburi-Bold",
+    "font_size": 52,
+    "font_color": "#00FF00",
+    "stroke_color": "#000000",
+    "stroke_width": 3,
+    "box": true,
+    "box_color": "#000000",
+    "box_opacity": 0.5,
+    "box_radius": 10,
+    "box_padding": 16,
+    "y": 0.26
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "clips": [
+    {
+      "file": "test.avi",
+      "line1": "🎬 ทดสอบ 3 บรรทัด",
+      "line2": "บรรทัดที่ 2 สีต่าง 🌈",
+      "line3": "บรรทัดสุดท้าย ✨",
+      "style_preset": "presets/style_3lines.json"
+    }
+  ]
+}

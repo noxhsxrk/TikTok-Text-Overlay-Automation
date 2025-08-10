@@ -1,0 +1,36 @@
+{
+    "clips": [
+        {
+            "file": "product_showcase.avi",
+            "line1": "🌟 สินค้าใหม่มาแล้ว! 🌟",
+            "line2": "ลิปสติกสีสวย 💄",
+            "line3": "ลด 50% วันนี้เท่านั้น ⚡",
+            "style_preset": "presets/style_3lines.json"
+        },{
+            "file": "tutorial_video.mov",
+            "line1": "📚 วิธีแต่งหน้าง่าย ๆ",
+            "line2": "สำหรับมือใหม่ ✨",
+            "style_preset": "presets/style_minimal.json"
+        },
+        {
+            "file": "review_compilation.avi",
+            "line1": "⭐ รีวิวจากลูกค้าจริง ⭐",
+            "line2": "คุณภาพดีเยี่ยม 💯",
+            "line3": "ราคาสุดคุ้ม 💰",
+            "line4": "ส่งฟรีทั่วไทย 🚚",
+            "line5": "รับประกัน 1 ปี ✅",
+            "style_preset": "presets/style_5lines.json"
+        },
+        {
+            "file": "behind_scenes.avi",
+            "line1": "🎬 Behind the Scenes",
+            "line2": "การถ่ายทำโฆษณา 📸"
+        },
+        {
+            "file": "promo.mov",
+            "line1": "ด่วนก่อนหมด",
+            "line2": "คุณภาพดีเยี่ยม 💯",
+            "style_preset": "presets/style_promo.json"
+        }
+    ]
+}
